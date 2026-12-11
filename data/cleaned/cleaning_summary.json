@@ -1,0 +1,61 @@
+{
+  "raw_train_shape": [
+    307511,
+    122
+  ],
+  "raw_test_shape": [
+    48744,
+    121
+  ],
+  "dropped_columns_count": 16,
+  "dropped_columns": [
+    "COMMONAREA_AVG",
+    "COMMONAREA_MEDI",
+    "COMMONAREA_MODE",
+    "FLOORSMIN_AVG",
+    "FLOORSMIN_MEDI",
+    "FLOORSMIN_MODE",
+    "FONDKAPREMONT_MODE",
+    "LIVINGAPARTMENTS_AVG",
+    "LIVINGAPARTMENTS_MEDI",
+    "LIVINGAPARTMENTS_MODE",
+    "NONLIVINGAPARTMENTS_AVG",
+    "NONLIVINGAPARTMENTS_MEDI",
+    "NONLIVINGAPARTMENTS_MODE",
+    "YEARS_BUILD_AVG",
+    "YEARS_BUILD_MEDI",
+    "YEARS_BUILD_MODE"
+  ],
+  "days_employed_anom_count": 55374,
+  "winsor_bounds": {
+    "AMT_INCOME_TOTAL": [
+      45000.0,
+      630000.0
+    ],
+    "AMT_CREDIT": [
+      62361.0,
+      2013840.0
+    ]
+  },
+  "splits": {
+    "train": {
+      "rows": 215257,
+      "cols": 124,
+      "target_rate": 0.08072675917624049
+    },
+    "val": {
+      "rows": 46127,
+      "cols": 124,
+      "target_rate": 0.08073362672621241
+    },
+    "test": {
+      "rows": 46127,
+      "cols": 124,
+      "target_rate": 0.08073362672621241
+    },
+    "application_test": {
+      "rows": 48744,
+      "cols": 123
+    }
+  }
+}

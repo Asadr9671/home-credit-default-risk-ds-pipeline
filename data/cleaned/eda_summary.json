@@ -1,0 +1,98 @@
+{
+  "target_counts": {
+    "0": 197880,
+    "1": 17377
+  },
+  "target_rate_pct": 8.0727,
+  "top_negative_corr": {
+    "EXT_SOURCE_3": -0.1779,
+    "EXT_SOURCE_2": -0.1602,
+    "EXT_SOURCE_1": -0.1561,
+    "AGE_YEARS": -0.0792,
+    "YEARS_EMPLOYED": -0.0759
+  },
+  "top_positive_corr": {
+    "DAYS_BIRTH": 0.0792,
+    "DAYS_EMPLOYED": 0.0759,
+    "REGION_RATING_CLIENT_W_CITY": 0.061,
+    "REGION_RATING_CLIENT": 0.0584,
+    "DAYS_LAST_PHONE_CHANGE": 0.054
+  },
+  "credit_goods_corr": 0.987,
+  "mann_whitney": [
+    {
+      "feature": "EXT_SOURCE_1",
+      "median_target0": 0.5167,
+      "median_target1": 0.3592,
+      "mann_whitney_p": 0.0
+    },
+    {
+      "feature": "EXT_SOURCE_2",
+      "median_target0": 0.5739,
+      "median_target1": 0.4405,
+      "mann_whitney_p": 0.0
+    },
+    {
+      "feature": "EXT_SOURCE_3",
+      "median_target0": 0.546,
+      "median_target1": 0.3808,
+      "mann_whitney_p": 0.0
+    },
+    {
+      "feature": "AGE_YEARS",
+      "median_target0": 43.4606,
+      "median_target1": 39.0609,
+      "mann_whitney_p": 2.0639930285784904e-296
+    },
+    {
+      "feature": "YEARS_EMPLOYED",
+      "median_target0": 4.6352,
+      "median_target1": 3.3429,
+      "mann_whitney_p": 6.255208929551867e-256
+    },
+    {
+      "feature": "AMT_CREDIT_LOG",
+      "median_target0": 13.1588,
+      "median_target1": 13.1123,
+      "mann_whitney_p": 1.6692059708494706e-18
+    }
+  ],
+  "chi_square": [
+    {
+      "feature": "CODE_GENDER",
+      "chi2": 646.88,
+      "dof": 2,
+      "p_value": 3.395073738116721e-141
+    },
+    {
+      "feature": "NAME_INCOME_TYPE",
+      "chi2": 820.32,
+      "dof": 7,
+      "p_value": 7.639376613580941e-173
+    },
+    {
+      "feature": "NAME_EDUCATION_TYPE",
+      "chi2": 694.08,
+      "dof": 4,
+      "p_value": 6.685693614484245e-149
+    },
+    {
+      "feature": "NAME_FAMILY_STATUS",
+      "chi2": 375.13,
+      "dof": 5,
+      "p_value": 6.763609591804346e-79
+    },
+    {
+      "feature": "NAME_HOUSING_TYPE",
+      "chi2": 287.22,
+      "dof": 5,
+      "p_value": 5.602797006373903e-60
+    },
+    {
+      "feature": "OCCUPATION_TYPE",
+      "chi2": 1386.07,
+      "dof": 18,
+      "p_value": 1.3955393884279397e-283
+    }
+  ]
+}
