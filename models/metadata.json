@@ -1,0 +1,10 @@
+{
+  "best_overall_model": "HistGradientBoosting (iter=150, depth=6)",
+  "best_overall_test_auc": 0.7677,
+  "best_overall_threshold": 0.17,
+  "best_logreg_model": "LogReg L1 Lasso (C=0.1)",
+  "best_c_ridge": 10.0,
+  "best_c_lasso": 0.1,
+  "lasso_zeroed_count": 64,
+  "total_encoded_features": 174
+}
